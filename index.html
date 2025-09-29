@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagem de Parabéns</title>
+</head>
+<body>
+    <div style="text-align: center; padding: 20px;">
+        <h1>Qual o nome do aniversariante?</h1>
+        <input type="text" id="nomeAniversariante" placeholder="Digite o nome aqui">
+        <button onclick="exibirMensagem()">Gerar mensagem</button>
+        <div id="mensagem" style="margin-top: 20px;"></div>
+    </div>
+    <script>
+        function exibirMensagem() {
+            var nome = document.getElementById("nomeAniversariante").value;
+            var mensagemDiv = document.getElementById("mensagem");
+            if (nome) {
+                var mensagem = "Parabéns, " + nome + "! Que esse novo ano de vida seja tão especial quanto você é pra mim! Que você conquiste tudo o que almeja e Deus sempre lhe dê muita saúde, amor e ilumine seu caminho! Amo você♡ \n Ass: Ycaro";
+                mensagemDiv.innerText = mensagem;
+            } else {
+                mensagemDiv.innerText = "Por favor, digite um nome.";
+            }
+        }
+    </script>
+</body>
+</html>
